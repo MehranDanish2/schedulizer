@@ -21,8 +21,8 @@ A desktop app (Python + PyQt5) that simulates how an operating system schedules 
 ## Run it
 
 ```bash
-pip install PyQt5
-python "OSP FINAL.py"
+pip install -r requirements.txt
+python schedulizer.py
 ```
 
 ## Built with
